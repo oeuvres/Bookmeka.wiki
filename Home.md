@@ -1,0 +1,1 @@
+Documentation de Bookmeka, plugin Omeka pour le texte (odt, xml/tei).
